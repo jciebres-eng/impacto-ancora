@@ -1,0 +1,6 @@
+{
+ "dia": "2026-12-30",
+ "formato": "impacto-ancora/1",
+ "o_que_e": "Resumo (SHA-256) das pontas das cadeias de hash da plataforma neste dia. Não é carimbo de tempo de Autoridade de Carimbo de Tempo; o horário do commit é do GitHub.",
+ "sha256_das_pontas": "bdab286f11659b75ca2a0a52d06426769a22ca9c5cc50cce8af405e8d003a853"
+}
